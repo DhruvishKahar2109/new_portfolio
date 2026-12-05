@@ -786,8 +786,8 @@
 
         .wa-float {
             position: fixed;
-            right: 20px;
-            bottom: 20px;
+            right: 40px;
+            bottom: 150px;
             width: 58px;
             height: 58px;
             border-radius: 50%;
@@ -835,8 +835,8 @@
 
         @media(max-width:600px) {
             .wa-float {
-                right: 14px;
-                bottom: 14px;
+                right: 22px;
+                bottom: 130px;
                 width: 52px;
                 height: 52px
             }

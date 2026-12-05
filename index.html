@@ -448,7 +448,7 @@
         var Tawk_API = Tawk_API || {},
             Tawk_LoadStart = new Date();
         window.addEventListener('load', function() {
-            if (TAWK_PROPERTY_ID === '6aaa5b6534861b344aabbb07') return; /* ID daalne tak load nahi hoga */
+            if (!TAWK_PROPERTY_ID || TAWK_PROPERTY_ID === 'YOUR_PROPERTY_ID') return; /* ID khali ho to load nahi hoga */
             setTimeout(function() {
                 var s1 = document.createElement('script'),
                     s0 = document.getElementsByTagName('script')[0];
@@ -457,7 +457,7 @@
                 s1.charset = 'UTF-8';
                 s1.setAttribute('crossorigin', '*');
                 s0.parentNode.insertBefore(s1, s0);
-            }, 2000);
+            }, 150);
         });
     </script>
 </body>
