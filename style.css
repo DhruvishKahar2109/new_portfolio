@@ -783,3 +783,61 @@
         footer a:hover {
             color: #67e8f9;
         }
+
+        .wa-float {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            width: 58px;
+            height: 58px;
+            border-radius: 50%;
+            background: #25D366;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 6px 20px rgba(37, 211, 102, .45);
+            z-index: 9999;
+            transition: transform .2s ease, box-shadow .2s ease;
+            text-decoration: none
+        }
+
+        .wa-float:hover {
+            transform: scale(1.08);
+            box-shadow: 0 8px 26px rgba(37, 211, 102, .6)
+        }
+
+        .wa-float svg {
+            width: 32px;
+            height: 32px;
+            fill: #fff
+        }
+
+        .wa-float::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            border-radius: 50%;
+            border: 2px solid #25D366;
+            animation: waPulse 2s infinite
+        }
+
+        @keyframes waPulse {
+            0% {
+                transform: scale(1);
+                opacity: .8
+            }
+
+            100% {
+                transform: scale(1.5);
+                opacity: 0
+            }
+        }
+
+        @media(max-width:600px) {
+            .wa-float {
+                right: 14px;
+                bottom: 14px;
+                width: 52px;
+                height: 52px
+            }
+        }
